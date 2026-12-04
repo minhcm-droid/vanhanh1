@@ -1,0 +1,42 @@
+newmtl steel
+Kd 0.55 0.62 0.66
+Ka 0.1 0.1 0.1
+Ks 0.3 0.3 0.3
+Ns 30
+
+newmtl blue
+Kd 0.1 0.34 0.58
+Ka 0.1 0.1 0.1
+Ks 0.3 0.3 0.3
+Ns 30
+
+newmtl orange
+Kd 0.95 0.45 0.08
+Ka 0.1 0.1 0.1
+Ks 0.3 0.3 0.3
+Ns 30
+
+newmtl dark
+Kd 0.16 0.2 0.24
+Ka 0.1 0.1 0.1
+Ks 0.3 0.3 0.3
+Ns 30
+
+newmtl green
+Kd 0.16 0.55 0.34
+Ka 0.1 0.1 0.1
+Ks 0.3 0.3 0.3
+Ns 30
+
+newmtl yellow
+Kd 0.94 0.72 0.1
+Ka 0.1 0.1 0.1
+Ks 0.3 0.3 0.3
+Ns 30
+
+newmtl white
+Kd 0.84 0.86 0.86
+Ka 0.1 0.1 0.1
+Ks 0.3 0.3 0.3
+Ns 30
+
